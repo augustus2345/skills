@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的豆瓣收藏助手"
+  short_description: "按现有 Notion 格式收藏书影音与游戏，自动查重并真正上传海报"
+  default_prompt: "请使用 $notion-media-collector 把这部作品加入我的豆瓣，查找资料、核对状态并上传海报。"
